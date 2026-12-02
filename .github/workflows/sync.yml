@@ -1,4 +1,4 @@
-name: Rocky7842_android_device_samsung_exynos9820-common
+name: android_device_samsung_exynos9820-common
 
 permissions:
   contents: write
